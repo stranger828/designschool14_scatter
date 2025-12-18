@@ -1,0 +1,70 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: var(--font-sans);
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+}
+
+.heroImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.heroImage:hover {
+    transform: scale(1.02);
+}
+
+.header {
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 1rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.05em;
+}
+
+.meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.1rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.description {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #333;
+    max-width: 800px;
+}
+
+.backButton {
+    display: inline-block;
+    margin-top: 3rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #171717;
+    color: white;
+    text-decoration: none;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.backButton:hover {
+    background-color: #444;
+}
